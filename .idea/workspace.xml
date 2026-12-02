@@ -6,8 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="8aac7842-3df2-4d05-a25c-7e17bdb63586" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hygiene.html" beforeDir="false" afterPath="$PROJECT_DIR$/hygiene.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles/main.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +29,7 @@
   &quot;keyToString&quot;: {
     &quot;JavaScript Debug.about.html.executor&quot;: &quot;Run&quot;,
     &quot;JavaScript Debug.contact.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.hygiene.html.executor&quot;: &quot;Run&quot;,
     &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
     &quot;JavaScript Debug.terms.html.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
@@ -70,7 +70,9 @@
       <updated>1796230727363</updated>
       <workItem from="1796230730136" duration="5290000" />
       <workItem from="1796236246665" duration="28000" />
-      <workItem from="1796236284377" duration="43000" />
+      <workItem from="1796236284377" duration="61000" />
+      <workItem from="1796236383380" duration="32000" />
+      <workItem from="1796236501882" duration="43000" />
     </task>
     <servers />
   </component>
