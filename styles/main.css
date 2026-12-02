@@ -1,0 +1,157 @@
+/* DEVELOPER Alyssa Cristobal, IS117-001, Fall 2026 */
+
+:root {
+  --bg: #1f1a24;
+  --box: #281f2d;
+  --text: #f4e8ee;
+  --pink: #ffb3cf;
+  --dark-pink: #ffb3cf;
+  --soft-pink: #2e2434;
+  --nav-pink: #382b3f;
+  --border: #5a4565;
+  --on-pink: #2a1b25;
+}
+
+body {
+  font-family: "Nunito", system-ui, Arial, sans-serif;
+  text-transform: lowercase;
+  background-color: var(--bg);
+  background-image: linear-gradient(rgba(31, 26, 36, 0.78), rgba(31, 26, 36, 0.78)),
+  url("../images/background.gif");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--text);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+button, .btn, input, select, option, textarea {
+  text-transform: lowercase;
+}
+
+h1, h2, h3, h4, h5, .h1, .h2, .h3, .h4, .h5, .display-4 {
+  font-family: "Fredoka", "Trebuchet MS", Arial, sans-serif;
+  font-weight: 600;
+  color: var(--dark-pink);
+}
+
+a {
+  color: var(--dark-pink);
+}
+
+.box {
+  background-color: var(--box);
+}
+
+.rounded {
+  border-radius: 1.5rem;
+}
+
+.border {
+  border: 2px solid var(--border);
+}
+
+.nav-bar {
+  background-color: var(--nav-pink);
+  border-bottom: 3px dotted var(--pink);
+}
+
+.nav-bar .nav-link {
+  color: var(--text);
+  font-weight: 700;
+  border-radius: 50rem;
+  padding: 0.4rem 1rem;
+}
+
+.nav-bar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.nav-bar .nav-link.active {
+  background-color: var(--pink);
+  color: var(--on-pink);
+}
+
+.navbar-toggler {
+  border-color: var(--pink);
+}
+
+.dropdown-menu {
+  border: 2px solid var(--border);
+  border-radius: 1rem;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus,
+.dropdown-item:active {
+  background-color: var(--soft-pink);
+  color: var(--dark-pink);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--pink);
+  outline-offset: 2px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--pink);
+  box-shadow: 0 0 0 0.2rem rgba(255, 179, 207, 0.3);
+}
+
+.btn-pink {
+  background-color: var(--pink);
+  color: var(--on-pink);
+  border: none;
+  border-radius: 50rem;
+  font-weight: 700;
+}
+
+.btn-pink:hover {
+  background-color: #ffd0e2;
+  color: var(--on-pink);
+}
+
+.hero {
+  background-color: var(--soft-pink);
+}
+
+.card {
+  background-color: var(--box);
+  border: 2px solid var(--border);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.sub-nav {
+  background-color: var(--soft-pink);
+}
+.sub-nav .nav-link {
+  color: var(--dark-pink);
+  border: 2px solid var(--pink);
+  background-color: var(--box);
+  border-radius: 50rem;
+}
+.sub-nav .nav-link.active {
+  background-color: var(--pink);
+  color: var(--on-pink);
+}
+
+main {
+  margin-bottom: 6em;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: var(--soft-pink);
+  font-size: 0.95rem;
+}
